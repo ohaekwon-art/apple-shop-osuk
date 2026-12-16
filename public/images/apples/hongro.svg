@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" fill="#FAF2EE"/>
+  <circle cx="200" cy="170" r="110" fill="#F2DFD8"/>
+  <path d="M204 82c10-16 24-22 36-20-8 14-20 22-34 24" fill="#3F6B4E"/>
+  <path d="M198 86c1-17-2-30-7-40" stroke="#5A3C2B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M198 92c-30-11-68 12-74 58-6 50 22 104 58 110 10 2 16-3 20-3s10 5 20 3c36-6 64-60 58-110-6-46-44-69-74-58h-8z" fill="url(#hongroGrad)"/>
+  <ellipse cx="166" cy="136" rx="16" ry="26" transform="rotate(-15 166 136)" fill="#FFD5CC" opacity="0.45"/>
+  <defs>
+    <radialGradient id="hongroGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 132) rotate(55) scale(130)">
+      <stop stop-color="#F26B5B"/>
+      <stop offset="0.6" stop-color="#D13030"/>
+      <stop offset="1" stop-color="#9A1B22"/>
+    </radialGradient>
+  </defs>
+</svg>

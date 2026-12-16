@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" fill="#F6F5EF"/>
+  <circle cx="200" cy="170" r="110" fill="#E8E4D3"/>
+  <path d="M203 82c6-18 18-28 32-30-5 14-15 25-29 31" fill="#47714C"/>
+  <path d="M198 86c0-18-3-31-9-41" stroke="#5C3D2A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M198 92c-32-13-72 8-79 54-8 54 24 110 63 114 11 1 16-4 20-4s9 5 20 4c39-4 71-60 63-114-7-46-47-67-79-54h-8z" fill="url(#arisooGrad)"/>
+  <ellipse cx="164" cy="138" rx="16" ry="25" transform="rotate(-16 164 138)" fill="#FFE4B8" opacity="0.45"/>
+  <defs>
+    <radialGradient id="arisooGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 135) rotate(55) scale(135)">
+      <stop stop-color="#F28B50"/>
+      <stop offset="0.55" stop-color="#D64933"/>
+      <stop offset="1" stop-color="#9B231E"/>
+    </radialGradient>
+  </defs>
+</svg>

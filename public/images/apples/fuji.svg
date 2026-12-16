@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" fill="#F8F3EC"/>
+  <circle cx="200" cy="170" r="110" fill="#EFE4D6"/>
+  <path d="M202 82c4-18 16-30 30-34-4 14-14 26-26 32" fill="#4A6B4F"/>
+  <path d="M198 86c0-18-3-32-10-42" stroke="#5E402E" stroke-width="6" stroke-linecap="round"/>
+  <path d="M198 92c-34-14-76 6-84 52-10 56 26 112 66 116 12 1 18-4 22-4s10 5 22 4c40-4 76-60 66-116-8-46-50-66-84-52h-8z" fill="url(#fujiGrad)"/>
+  <ellipse cx="164" cy="138" rx="18" ry="28" transform="rotate(-18 164 138)" fill="#F9C5B8" opacity="0.45"/>
+  <circle cx="152" cy="182" r="2.5" fill="#FBE5B8" opacity="0.65"/>
+  <circle cx="172" cy="204" r="2" fill="#FBE5B8" opacity="0.65"/>
+  <circle cx="232" cy="166" r="2.2" fill="#FBE5B8" opacity="0.55"/>
+  <defs>
+    <radialGradient id="fujiGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(172 135) rotate(55) scale(135)">
+      <stop stop-color="#E85A4F"/>
+      <stop offset="0.65" stop-color="#C8342E"/>
+      <stop offset="1" stop-color="#8C1D18"/>
+    </radialGradient>
+  </defs>
+</svg>

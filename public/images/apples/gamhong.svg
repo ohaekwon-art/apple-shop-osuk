@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" fill="#F6EFF1"/>
+  <circle cx="200" cy="170" r="110" fill="#EADCE0"/>
+  <path d="M204 82c9-17 21-25 34-26-7 15-17 24-31 28" fill="#3E6143"/>
+  <path d="M198 86c0-18-4-32-10-42" stroke="#4D3224" stroke-width="6" stroke-linecap="round"/>
+  <path d="M198 92c-35-14-78 9-84 56-8 56 26 112 66 114 11 1 18-4 22-4s11 5 22 4c40-2 74-58 66-114-6-47-49-70-84-56h-8z" fill="url(#gamhongGrad)"/>
+  <ellipse cx="164" cy="136" rx="17" ry="26" transform="rotate(-18 164 136)" fill="#F3B8B4" opacity="0.4"/>
+  <path d="M150 185c10 12 24 18 42 18" stroke="#D19A5A" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <defs>
+    <radialGradient id="gamhongGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 132) rotate(55) scale(135)">
+      <stop stop-color="#C94145"/>
+      <stop offset="0.6" stop-color="#8F1D2C"/>
+      <stop offset="1" stop-color="#580E1B"/>
+    </radialGradient>
+  </defs>
+</svg>

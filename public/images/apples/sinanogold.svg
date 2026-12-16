@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" fill="#FAF7EB"/>
+  <circle cx="200" cy="170" r="110" fill="#F2EAD0"/>
+  <path d="M204 80c8-18 22-26 36-26-7 15-19 25-33 28" fill="#527B4B"/>
+  <path d="M198 86c0-18-3-31-8-41" stroke="#684A32" stroke-width="6" stroke-linecap="round"/>
+  <path d="M198 92c-33-12-74 10-80 56-7 54 25 108 64 112 11 1 16-4 20-4s9 5 20 4c39-4 71-58 64-112-6-46-47-68-80-56h-8z" fill="url(#goldGrad)"/>
+  <ellipse cx="165" cy="138" rx="18" ry="28" transform="rotate(-18 165 138)" fill="#FFF9D6" opacity="0.6"/>
+  <defs>
+    <radialGradient id="goldGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(168 134) rotate(55) scale(135)">
+      <stop stop-color="#FBE27A"/>
+      <stop offset="0.65" stop-color="#E7B83B"/>
+      <stop offset="1" stop-color="#BD861B"/>
+    </radialGradient>
+  </defs>
+</svg>

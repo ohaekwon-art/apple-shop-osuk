@@ -1,0 +1,21 @@
+{
+  "name": "apple-shop-osuk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "오숙과수원 - 품종별 사과 판매 스토어 및 판매자 관리 웹 애플리케이션",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
