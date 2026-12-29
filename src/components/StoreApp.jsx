@@ -1,16 +1,18 @@
-import { useCallback, useEffect, useState } from 'react';
-import { BuyerStorefront } from './components/BuyerStorefront';
-import { CartDrawer } from './components/CartDrawer';
-import { CheckoutModal } from './components/CheckoutModal';
-import { Header } from './components/Header';
-import { OrderLookupModal } from './components/OrderLookupModal';
-import { ProductDetailModal } from './components/ProductDetailModal';
-import { SellerStudio } from './components/SellerStudio';
-import { fetchStorefront } from './lib/api';
+'use client';
+
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { fetchStorefront } from '../lib/api';
+import { BuyerStorefront } from './BuyerStorefront';
+import { CartDrawer } from './CartDrawer';
+import { CheckoutModal } from './CheckoutModal';
+import { Header } from './Header';
+import { OrderLookupModal } from './OrderLookupModal';
+import { ProductDetailModal } from './ProductDetailModal';
+import { SellerStudio } from './SellerStudio';
 
 const CART_STORAGE_KEY = 'apple-shop-osuk:cart:v1';
 
-export default function App() {
+export default function StoreApp() {
   const [storefront, setStorefront] = useState(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
@@ -24,19 +26,26 @@ export default function App() {
   const [checkoutItems, setCheckoutItems] = useState(null);
   const [lookupOpen, setLookupOpen] = useState(false);
 
-  const [cart, setCart] = useState(() => {
-    try {
-      const saved = localStorage.getItem(CART_STORAGE_KEY);
-      return saved ? JSON.parse(saved) : [];
-    } catch {
-      return [];
-    }
-  });
+  const [cart, setCart] = useState([]);
+  const cartLoadedRef = useRef(false);
 
   const [toast, setToast] = useState(null);
 
   const showToast = useCallback((message, isError = false) => {
     setToast({ message, isError, id: Date.now() });
+  }, []);
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(CART_STORAGE_KEY);
+      if (saved) {
+        setCart(JSON.parse(saved));
+      }
+    } catch {
+      // ignore storage errors
+    } finally {
+      cartLoadedRef.current = true;
+    }
   }, []);
 
   useEffect(() => {
@@ -46,6 +55,7 @@ export default function App() {
   }, [toast]);
 
   useEffect(() => {
+    if (!cartLoadedRef.current) return;
     try {
       localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
     } catch {
@@ -141,7 +151,6 @@ export default function App() {
   }
 
   function handleOrderComplete() {
-    // Clear cart if checkout was initiated from the cart
     if (checkoutItems === cart) {
       setCart([]);
     }

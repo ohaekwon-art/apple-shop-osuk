@@ -108,8 +108,9 @@ function syncProductStockStatus(product) {
 }
 
 export class JsonStore {
-  constructor(dataDir) {
+  constructor(dataDir, options = {}) {
     this.dataDir = dataDir;
+    this.inlineUploads = Boolean(options.inlineUploads);
     this.storeFile = path.join(dataDir, 'store.json');
     this.uploadsDir = path.join(dataDir, 'uploads');
     this._lock = Promise.resolve();
@@ -722,6 +723,10 @@ export class JsonStore {
     const buffer = Buffer.from(base64Clean, 'base64');
     if (buffer.length === 0 || buffer.length > 5 * 1024 * 1024) {
       throw new AppError('이미지 크기는 5MB 이하여야 합니다.', 400, 'FILE_TOO_LARGE');
+    }
+
+    if (this.inlineUploads) {
+      return `data:${mimeType};base64,${buffer.toString('base64')}`;
     }
 
     const filename = `apple-${Date.now()}-${crypto.randomBytes(4).toString('hex')}${ext}`;
